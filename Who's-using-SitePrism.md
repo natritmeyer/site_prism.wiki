@@ -1,1 +1,1 @@
-![http://www.itv.com/itvplayer](http://www.itvmedia.co.uk/common/template/images/itv-logo-footer.png) - ITV Player
+![http://www.itv.com/itvplayer](http://www.itvmedia.co.uk/common/template/images/itv-logo-footer.png "ITV Player") - ITV Player
