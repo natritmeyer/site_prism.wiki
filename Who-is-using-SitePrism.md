@@ -4,6 +4,8 @@
 
 [![The Telegraph](http://www.telegraph.co.uk/template/ver1-0/i/telegraph_print_190.gif)](http://www.telegraph.co.uk/)
 
+[![Net-A-Porter](http://www.mrporter.com/mrporter/content/footer/nap_logo_double.png)](http://www.net-a-porter.com/)
+
 [Centro](http://www.centro.net)
 
 [British Council](http://www.britishcouncil.org/)
