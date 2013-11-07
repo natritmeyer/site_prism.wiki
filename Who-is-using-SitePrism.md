@@ -2,6 +2,8 @@
 
 [![BBC](http://static.bbci.co.uk/frameworks/barlesque/2.51.6/orb/4/img/bbc-blocks-dark.png)](http://www.bbc.co.uk)
 
+[![The Telegraph](http://www.telegraph.co.uk/template/ver1-0/i/telegraph_print_190.gif)](http://www.telegraph.co.uk/)
+
 [Centro](http://www.centro.net)
 
 [British Council](http://www.britishcouncil.org/)
