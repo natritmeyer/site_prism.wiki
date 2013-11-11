@@ -8,4 +8,4 @@
 
 [![British Council](http://i1.ytimg.com/i/pPo_0b7_nvXYBy6EbbMC5A/mq1.jpg?v=bf9bd9)](http://www.britishcouncil.org/)
 
-[Centro](http://www.centro.net)
+[![Centro](http://www.centro.net/sites/all/themes/centro/images/centro_logo_blue_new.png)](http://www.centro.net)
