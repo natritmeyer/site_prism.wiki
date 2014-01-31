@@ -13,3 +13,5 @@
 [![Yammer](https://c64.assets-yammer.com/images/public_site/yammer_logos/yammer-logo-ps3.png)](http://www.yammer.com)
 
 [![TopVisible](http://static.topvisible.se/bilder/top-visible2.png)](http://www.topvisible.se)
+
+[![Tesco](http://www.tescoplc.com/assets/images/logos/logo_site.gif)](http://www.tesco.com)
