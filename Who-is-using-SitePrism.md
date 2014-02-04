@@ -15,3 +15,5 @@
 [![TopVisible](http://static.topvisible.se/bilder/top-visible2.png)](http://www.topvisible.se)
 
 [![Tesco](http://www.tescoplc.com/assets/images/logos/logo_site.gif)](http://www.tesco.com)
+
+[![Grouper](http://i.imgur.com/nAMo8dl.png)](http://www.joingrouper.com/)
