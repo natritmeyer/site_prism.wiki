@@ -17,3 +17,5 @@
 [![Tesco](http://www.tescoplc.com/assets/images/logos/logo_site.gif)](http://www.tesco.com)
 
 [![Grouper](http://i.imgur.com/jdxYs9d.png)](http://www.joingrouper.com/)
+
+[![Xing](http://corporate.xing.com/typo3temp/pics/b994770776.jpg)](http://www.xing.com/)
