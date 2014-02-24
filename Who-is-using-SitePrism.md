@@ -19,3 +19,5 @@
 [![Grouper](http://i.imgur.com/jdxYs9d.png)](http://www.joingrouper.com/)
 
 [![Xing](http://corporate.xing.com/typo3temp/pics/b994770776.jpg)](http://www.xing.com/)
+
+[![The Climate Corporation](https://s3.amazonaws.com/wp-origin.climate.com/wp-content/uploads/2014/02/06192007/tcc_logo_marcom.png)
