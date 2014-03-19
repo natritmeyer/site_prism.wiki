@@ -23,3 +23,5 @@
 [![The Climate Corporation](https://s3.amazonaws.com/wp-origin.climate.com/wp-content/uploads/2014/02/06192007/tcc_logo_marcom.png)](http://www.climate.com)
 
 [![The Money Advice Service](https://www.moneyadviceservice.org.uk/assets/logo_en-6a1d9a07c528987e9716c0afb7742236.svg)](http://www.moneyadviceservice.org.uk)
+
+[![Mingle](http://www.thoughtworks.com/imgs/products/mingle-logo.png)](http://getmingle.io)
