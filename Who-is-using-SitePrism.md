@@ -26,4 +26,4 @@
 
 [![Mingle](http://www.thoughtworks.com/imgs/products/mingle-logo.png)](http://getmingle.io)
 
-[![Sharewise](http://i58.tinypic.com/2mrv2c2.jpg](http://sharewise.com)
+[![Sharewise](http://oi58.tinypic.com/2mrv2c2.jpg)](http://sharewise.com)
