@@ -25,3 +25,5 @@
 [![The Money Advice Service](https://www.moneyadviceservice.org.uk/assets/logo_en-6a1d9a07c528987e9716c0afb7742236.svg)](http://www.moneyadviceservice.org.uk)
 
 [![Mingle](http://www.thoughtworks.com/imgs/products/mingle-logo.png)](http://getmingle.io)
+
+[![Sharewise](http://i58.tinypic.com/2mrv2c2.jpg](http://sharewise.com)
