@@ -1,0 +1,35 @@
+[![ITV Player](http://www.itvmedia.co.uk/common/template/images/itv-logo-footer.png)](http://www.itv.com/itvplayer)
+
+[![BBC](http://static.bbci.co.uk/frameworks/barlesque/2.51.6/orb/4/img/bbc-blocks-dark.png)](http://www.bbc.co.uk)
+
+[![The Telegraph](http://www.telegraph.co.uk/template/ver1-0/i/telegraph_print_190.gif)](http://www.telegraph.co.uk/)
+
+[![Net-A-Porter](http://www.mrporter.com/mrporter/content/footer/nap_logo_double.png)](http://www.net-a-porter.com/)
+
+[![British Council](http://i1.ytimg.com/i/pPo_0b7_nvXYBy6EbbMC5A/mq1.jpg?v=bf9bd9)](http://www.britishcouncil.org/)
+
+[![Centro](http://www.centro.net/sites/all/themes/centro/images/centro_logo_blue_new.png)](http://www.centro.net)
+
+[![Yammer](https://c64.assets-yammer.com/images/public_site/yammer_logos/yammer-logo-ps3.png)](http://www.yammer.com)
+
+[![TopVisible](http://static.topvisible.se/bilder/top-visible2.png)](http://www.topvisible.se)
+
+[![Tesco](http://www.tescoplc.com/assets/images/logos/logo_site.gif)](http://www.tesco.com)
+
+[![Grouper](http://i.imgur.com/jdxYs9d.png)](http://www.joingrouper.com/)
+
+[![Xing](http://corporate.xing.com/typo3temp/pics/b994770776.jpg)](http://www.xing.com/)
+
+[![The Climate Corporation](https://s3.amazonaws.com/wp-origin.climate.com/wp-content/uploads/2014/02/06192007/tcc_logo_marcom.png)](http://www.climate.com)
+
+[![The Money Advice Service](https://www.moneyadviceservice.org.uk/assets/logo_en-6a1d9a07c528987e9716c0afb7742236.svg)](http://www.moneyadviceservice.org.uk)
+
+[![Mingle](http://www.thoughtworks.com/imgs/products/mingle-logo.png)](http://getmingle.io)
+
+[![Sharewise](http://oi58.tinypic.com/2mrv2c2.jpg)](http://sharewise.com)
+
+[<img src="http://static.squarespace.com/static/51eef63ae4b089778deccb24/t/522cb69be4b074119b21db97/1375925773732/Betterment.png" width="300"/>](https://www.betterment.com)
+
+[![Cantiere Creativo](http://i.imgur.com/bJXfPNd.png)](http://cantierecreativo.net)
+
+[![BBC News](https://cloud.githubusercontent.com/assets/1492067/4190919/ac00da54-3789-11e4-8084-83bd0685b4e1.png)](https://github.com/BBC-News)
