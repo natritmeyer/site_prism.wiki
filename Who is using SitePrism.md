@@ -37,3 +37,5 @@
 [![Wyngle](https://www.wyngle.com/assets/content/wyngle_logo_sm_topnav-8dc0f934616a2e62bd916b9df37f28bb.png)](https://www.wyngle.com)
 
 [Book&Table](http://www.bookandtable.com)
+
+[![Okazjum.pl](http://okazjum.pl/assets/okazjum-logo.png)](https://okazjum.pl)
