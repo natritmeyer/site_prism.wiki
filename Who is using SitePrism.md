@@ -39,3 +39,5 @@
 [Book&Table](http://www.bookandtable.com)
 
 [![Okazjum.pl](http://okazjum.pl/assets/okazjum-logo.png)](https://okazjum.pl)
+
+[![Cohealo](http://cohealo.wpengine.com/wp-content/uploads/2013/03/cohealo-logo.png)](http://cohealo.com)
