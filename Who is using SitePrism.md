@@ -43,3 +43,5 @@
 [![Cohealo](http://cohealo.wpengine.com/wp-content/uploads/2013/03/cohealo-logo.png)](http://cohealo.com)
 
 [![Monterail](http://monterail.com/images/new-logo.png)](http://monterail.com)
+
+[<img src="http://files.brightcove.com/brightcove-logo-horizontal-grey-new.jpg" width="400"/>](https://www.brightcove.com)
