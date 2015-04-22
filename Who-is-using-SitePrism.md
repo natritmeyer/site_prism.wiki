@@ -47,3 +47,5 @@
 [<img src="http://files.brightcove.com/brightcove-logo-horizontal-grey-new.jpg" width="400"/>](https://www.brightcove.com)
 
 [![America's Test Kitchen](https://d3cizcpymoenau.cloudfront.net/assets/atk/images/atk_logo-c9bacaf3a3b441fd3a84e6ebdfa8f69d.png)](http://www.americastestkitchen.com/)
+
+[![Sky](http://assets.sky.com/dist/1210/static/sky-logo-redesign.png)](http://sky.com/)
