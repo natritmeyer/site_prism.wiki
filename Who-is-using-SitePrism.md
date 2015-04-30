@@ -49,3 +49,5 @@
 [![America's Test Kitchen](https://d3cizcpymoenau.cloudfront.net/assets/atk/images/atk_logo-c9bacaf3a3b441fd3a84e6ebdfa8f69d.png)](http://www.americastestkitchen.com/)
 
 [![Sky](http://assets.sky.com/dist/1210/static/sky-logo-redesign.png)](http://sky.com/)
+
+[![Fun-box](http://monosnap.com/image/VwB1HMeizVF3HEGKSra3zlC5KYVKs5.png)](http://www.fun-box.ru)
