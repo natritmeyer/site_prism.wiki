@@ -51,3 +51,5 @@
 [![Sky](http://assets.sky.com/dist/1210/static/sky-logo-redesign.png)](http://sky.com/)
 
 [![Fun-box](http://monosnap.com/image/VwB1HMeizVF3HEGKSra3zlC5KYVKs5.png)](http://www.fun-box.ru)
+
+[![Huffington Post](https://www.jivacubes.com/wp-content/uploads/2013/09/huffington-post-logo.jpg)](http://www.huffingtonpost.com/)
