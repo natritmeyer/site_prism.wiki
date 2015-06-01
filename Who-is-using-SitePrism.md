@@ -1,6 +1,6 @@
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
-[![ITV Player](http://www.itvmedia.co.uk/common/template/images/itv-logo-footer.png)](http://www.itv.com/itvplayer)
+[ITV Player](http://www.itv.com/itvplayer)
 
 [![BBC](http://static.bbci.co.uk/frameworks/barlesque/2.51.6/orb/4/img/bbc-blocks-dark.png)](http://www.bbc.co.uk)
 
@@ -10,7 +10,7 @@
 
 [![British Council](http://i1.ytimg.com/i/pPo_0b7_nvXYBy6EbbMC5A/mq1.jpg?v=bf9bd9)](http://www.britishcouncil.org/)
 
-[![Centro](http://www.centro.net/sites/all/themes/centro/images/centro_logo_blue_new.png)](http://www.centro.net)
+[![Centro](http://www.centro.net/assets/images/logo.png)](http://www.centro.net)
 
 [![Yammer](https://c64.assets-yammer.com/images/public_site/yammer_logos/yammer-logo-ps3.png)](http://www.yammer.com)
 
@@ -40,7 +40,7 @@
 
 [Book&Table](http://www.bookandtable.com)
 
-[![Okazjum.pl](http://okazjum.pl/assets/okazjum-logo.png)](https://okazjum.pl)
+[![Okazjum.pl](https://assets.okazjum.pl/assets/okazjum-logo.png)](https://okazjum.pl)
 
 [![Cohealo](http://cohealo.wpengine.com/wp-content/uploads/2013/03/cohealo-logo.png)](http://cohealo.com)
 
