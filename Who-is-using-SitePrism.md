@@ -57,4 +57,5 @@
 [![Fun-box](http://monosnap.com/image/VwB1HMeizVF3HEGKSra3zlC5KYVKs5.png)](http://www.fun-box.ru)
 
 [![Huffington Post](https://www.jivacubes.com/wp-content/uploads/2013/09/huffington-post-logo.jpg)](http://www.huffingtonpost.com/)
+
 [![CipherHealth](https://cipherhealth.com/wp-content/uploads/2015/02/Img_Logo_CipherHealth.png)](https://cipherhealth.com/)
