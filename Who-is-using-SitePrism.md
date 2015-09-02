@@ -1,5 +1,7 @@
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
+[![CloudLogistics](http://i.imgur.com/GgVIQNy.png)](http://www.gocloudlogistics.com/)
+
 [Shopa](https://shopa.com/)
 
 [ITV Player](http://www.itv.com/itvplayer)
