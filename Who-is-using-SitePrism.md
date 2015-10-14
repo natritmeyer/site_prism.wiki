@@ -67,3 +67,5 @@
 <a href="https://www.ollertapp.com"><img src="http://www.sep.com/img/projects-05.png" width="300px"/></a>
 
 [![atVenu](http://atvenu.com/wp-content/uploads/2015/05/atvenu-logo.png)](http://www.atvenu.com)
+
+[![atVenu](https://eventify.it/assets/eventify_logo@2x-1ab76340cd8e168accd967f6d054ff44.png)](https://eventify.it)
