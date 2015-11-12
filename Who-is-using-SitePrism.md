@@ -1,5 +1,7 @@
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
+[![ID.me](https://s3.amazonaws.com/idme-design/brand-assets/Primary-IDme-Logo-RGB.png)](http://www.id.me)
+
 [![CloudLogistics](http://i.imgur.com/GgVIQNy.png)](http://www.gocloudlogistics.com/)
 
 [Shopa](https://shopa.com/)
