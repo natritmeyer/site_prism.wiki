@@ -74,4 +74,4 @@
 
 [![Fyber GmbH](http://www.fyber.com/images/press/logo/Fyber_Official_Logo.png)](https://www.fyber.com/)
 
-[Picsolve]
+Picsolve
