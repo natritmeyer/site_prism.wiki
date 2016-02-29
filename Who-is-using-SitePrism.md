@@ -75,3 +75,5 @@
 [![Fyber GmbH](http://www.fyber.com/images/press/logo/Fyber_Official_Logo.png)](https://www.fyber.com/)
 
 Picsolve
+
+[![Netguru](http://cdn2.hubspot.net/hubfs/493098/images/logos/static.svg)](http://netguru.co)
