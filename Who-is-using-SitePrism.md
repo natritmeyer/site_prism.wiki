@@ -1,4 +1,4 @@
-![SIS UC Berkeley](http://sis-project.berkeley.edu/sites/default/files/berkeley-sis-project-logo2.png)
+[STUDENT INFORMATION SYSTEM UC Berkeley]
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
 [![ID.me](https://s3.amazonaws.com/idme-design/brand-assets/Primary-IDme-Logo-RGB.png)](http://www.id.me)
