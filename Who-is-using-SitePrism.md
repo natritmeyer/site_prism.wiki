@@ -1,4 +1,7 @@
 [STUDENT INFORMATION SYSTEM UC Berkeley]
+
+[![Money Advice Service](https://masjumpprdstorage.blob.core.windows.net/responsive-assets/a/logo-sprite-en-f13de50d8bcd8dbbabfbe56b441a8633.png)](https://www.moneyadviceservice.org.uk)
+
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
 [![ID.me](https://s3.amazonaws.com/idme-design/brand-assets/Primary-IDme-Logo-RGB.png)](http://www.id.me)
