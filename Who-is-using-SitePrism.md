@@ -83,3 +83,6 @@ Picsolve
 [![Netguru](http://cdn2.hubspot.net/hubfs/493098/images/logos/static.svg)](http://netguru.co)
 
 [![LogiGear](http://logigear.com/themes/flatui/images/logos/logigear.png)](http://logigear.com/)
+
+[![Drawbotics](https://drawbotics.github.io/style-guide/bundle/logo-drawbotics.svg)](https://drawbotics.com/)
+
