@@ -20,7 +20,7 @@
 
 [![British Council](http://i1.ytimg.com/i/pPo_0b7_nvXYBy6EbbMC5A/mq1.jpg?v=bf9bd9)](http://www.britishcouncil.org/)
 
-[![Centro](http://www.centro.net/assets/images/logo.png)](http://www.centro.net)
+[![Centro](http://www.centro.net/blogdev/wp-content/uploads/2016/03/centro-logo.png)](http://www.centro.net)
 
 [![Yammer](https://c64.assets-yammer.com/images/public_site/yammer_logos/yammer-logo-ps3.png)](http://www.yammer.com)
 
