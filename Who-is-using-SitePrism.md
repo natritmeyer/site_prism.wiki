@@ -1,5 +1,7 @@
 [STUDENT INFORMATION SYSTEM UC Berkeley]
 
+[![Detox Delight](https://assets-prod.detox-delight.info/assets/frontend/logo-4445cf72935fce7ada73b8fdc48ac79c3a570cc6e79291d6d5358895789f80f3.png)](https://www.detox-delight.com)
+
 [![Money Advice Service](https://masjumpprdstorage.blob.core.windows.net/responsive-assets/a/logo-sprite-en-f13de50d8bcd8dbbabfbe56b441a8633.png)](https://www.moneyadviceservice.org.uk)
 
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
