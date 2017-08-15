@@ -91,3 +91,4 @@ Picsolve
 [![Drawbotics](https://drawbotics.github.io/style-guide/bundle/logo-drawbotics.svg)](https://drawbotics.com/)
 [![Cloud Logistics](https://s3.amazonaws.com/cloudlogistics-website/navbar/cl-navbar-logo_nav_optim2-1.png)](http://www.gocloudlogistics.com/)
 
+[![CoverMyMeds](https://www.covermymeds.com/main/wp-content/themes/mana-child/images/CoverMyMeds_Logo.png)](https://www.covermymeds.com/)
