@@ -84,6 +84,8 @@
 
 [![Fyber GmbH](http://www.fyber.com/images/press/logo/Fyber_Official_Logo.png)](https://www.fyber.com/)
 
+[![Gympass Logo](https://drty4o3baw9rh.cloudfront.net/assets/gp/logo/gympass_h_red-f059211f27908c0fe4247d437c73f80d.svg)](https://gympass.com)
+
 Picsolve
 
 [![Netguru](http://cdn2.hubspot.net/hubfs/493098/images/logos/static.svg)](http://netguru.co)
@@ -94,5 +96,3 @@ Picsolve
 [![Cloud Logistics](https://s3.amazonaws.com/cloudlogistics-website/navbar/cl-navbar-logo_nav_optim2-1.png)](http://www.gocloudlogistics.com/)
 
 [![CoverMyMeds](https://www.covermymeds.com/main/wp-content/themes/mana-child/images/CoverMyMeds_Logo.png)](https://www.covermymeds.com/)
-
-[![Gympass Logo](https://drty4o3baw9rh.cloudfront.net/assets/gp/logo/gympass_h_red-f059211f27908c0fe4247d437c73f80d.svg)](https://gympass.com)
