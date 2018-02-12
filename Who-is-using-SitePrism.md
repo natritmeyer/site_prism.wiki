@@ -96,3 +96,5 @@ Picsolve
 [![Cloud Logistics](https://s3.amazonaws.com/cloudlogistics-website/navbar/cl-navbar-logo_nav_optim2-1.png)](http://www.gocloudlogistics.com/)
 
 [![CoverMyMeds](https://www.covermymeds.com/main/wp-content/themes/mana-child/images/CoverMyMeds_Logo.png)](https://www.covermymeds.com/)
+
+[![TINYpulse](https://www.tinypulse.com/hubfs/tinypulse-logo.png?t=1518221858300)](https://www.tinypulse.com)
