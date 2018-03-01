@@ -98,3 +98,5 @@ Picsolve
 [![CoverMyMeds](https://www.covermymeds.com/main/wp-content/themes/mana-child/images/CoverMyMeds_Logo.png)](https://www.covermymeds.com/)
 
 [![TINYpulse](https://www.tinypulse.com/hubfs/tinypulse-logo.png?t=1518221858300)](https://www.tinypulse.com)
+
+[![Doximity](https://engineering.doximity.com/assets/marketing/logo-doximity-4fd381640ec86c0f817862608a79930d63241756d28600b21c8c9d78148e4d1a.svg)](https://engineering.doximity.com/)
