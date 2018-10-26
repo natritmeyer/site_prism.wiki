@@ -24,6 +24,8 @@
 
 [![Net-A-Porter](http://www.mrporter.com/mrporter/content/footer/nap_logo_double.png)](http://www.net-a-porter.com/)
 
+[<img src="http://showmax.akamaized.net/e/logo/showmax_black.png" width="400"/>](https://tech.showmax.com)
+
 [![British Council](http://i1.ytimg.com/i/pPo_0b7_nvXYBy6EbbMC5A/mq1.jpg?v=bf9bd9)](http://www.britishcouncil.org/)
 
 [![Centro](http://www.centro.net/blogdev/wp-content/uploads/2016/03/centro-logo.png)](http://www.centro.net)
