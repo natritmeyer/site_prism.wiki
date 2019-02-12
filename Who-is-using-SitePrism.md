@@ -7,6 +7,7 @@
 [![Money Advice Service](https://masjumpprdstorage.blob.core.windows.net/responsive-assets/a/logo-sprite-en-f13de50d8bcd8dbbabfbe56b441a8633.png)](https://www.moneyadviceservice.org.uk)
 
 [![SalesLoft](https://i.imgur.com/TUlwS0d.jpg)](https://salesloft.com)
+(https://virginholidays.co.uk)
 
 [![NewRelic](http://newrelic.com/assets/newrelic/logo_NR-fb.png)](http://www.newrelic.com)
 
