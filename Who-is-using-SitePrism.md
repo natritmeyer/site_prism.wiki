@@ -1,4 +1,4 @@
-[![SPHERE SOFTWARE](https://sphereinc.com/wp-content/uploads/2019/01/sphere-logo-1.svg)](https://sphereinc.com/)
+[<img src="https://drive.google.com/uc?export=view&id=1Q1XJOE1oKC3MR9dDHMpQhE4diU7Jl0CT" width=500>](https://sphereinc.com/)
 
 [![MDLIVE](https://pbs.twimg.com/profile_images/718555586242039808/UhpM3PCw.jpg)](https://welcome.mdlive.com/)
 
